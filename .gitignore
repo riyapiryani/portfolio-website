@@ -1,0 +1,16 @@
+# installed packages and build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# secrets and local settings
+.env
+.env.*
+!.env.example
+
+# logs and clutter
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
